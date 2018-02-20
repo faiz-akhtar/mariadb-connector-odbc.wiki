@@ -81,6 +81,11 @@ _**General Notes:**_
    ```shell 
       mysql -u root -e "DROP USER ''@'localhost';"
   ``` 
+* Create file `/etc/my.cnf` with following content (RHEL 7.4 only).
+   ```shell
+      [mysqld]
+      max_allowed_packet=50M
+  ``` 
 * Run tests 
    ```shell 
       cd /<source_root>/server-mariadb-10.2.12/
