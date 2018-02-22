@@ -54,9 +54,9 @@ _**General Notes:**_
   ``` 
 * Create the following softlink
    ```shell
-      sudo ln -sf /var/lib/mysql/mysql.sock /tmp/mysql.sock (RHEL)
-      sudo ln -sf /run/mysql/mysql.sock /tmp/mysql.sock (SLES)
-      sudo ln -sf /var/run/mysqld/mysqld.sock /tmp/mysql.sock (Ubuntu)
+      sudo ln -s /var/lib/mysql/mysql.sock /tmp/mysql.sock (RHEL)
+      sudo ln -s /run/mysql/mysql.sock /tmp/mysql.sock (SLES)
+      sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock (Ubuntu)
   ``` 
 * Drop anonymous user (RHEL and SLES) 
    ```shell 
